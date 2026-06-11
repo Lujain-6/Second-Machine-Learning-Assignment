@@ -61,10 +61,5 @@ The system demonstrated phenomenal classification precision and distinct spatial
 * **Data Visualization Client:** `matplotlib`, `seaborn`
 * **Data Connection Client:** `ucimlrepo`
 
----
 
-## 📂 Repository Structure
-```text
-├── Supervised_Classification.ipynb  # Executable notebook for Logistic Regression & Naive Bayes models
-├── Unsupervised_Clustering.ipynb    # Executable notebook for K-Means, Hierarchical structures & Silhouette validation
-└── README.md                        # Main repository architectural guide
+
